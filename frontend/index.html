@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growth 250 Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>Growth 250 & JPX Mid/Small Cap Analyzer</h1>
+            <p>本日の「上がりそうな株」買い目シグナル（両指数の代表30銘柄）</p>
+        </header>
+
+        <div class="controls">
+            <button id="analyze-btn" class="glass-btn">
+                <span class="icon">🔍</span> 分析を開始する
+            </button>
+        </div>
+
+        <div id="loader" class="loader-container hidden">
+            <div class="spinner"></div>
+            <p>株価データを取得・分析中...</p>
+        </div>
+
+        <div id="results" class="results-grid hidden">
+            <!-- Cards will be injected here -->
+        </div>
+        
+        <div id="error-message" class="error hidden"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
